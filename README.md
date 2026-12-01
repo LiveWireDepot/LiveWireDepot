@@ -1,16 +1,17 @@
-## Hi there 👋
+# Mark Beebe
 
-<!--
-**LiveWireDepot/LiveWireDepot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I lead demand generation for B2B software companies. I like being close enough to the work to see where a campaign, a handoff or a piece of automation breaks down. Some of the most useful work starts with a simple question: what decision are we trying to make easier?
 
-Here are some ideas to get you started:
+Lately I’ve been building and testing AI workflows for account research, prioritization and repetitive operations. I’m interested in what it takes to make those tools useful on an ordinary Tuesday. Can someone trace a recommendation back to the evidence? Can they spot where it needs a second look? Is it worth the cost to run again next week?
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+- **[Demand Gen Signal Engine](https://github.com/LiveWireDepot/demand-gen-signal-engine)** — A way to tell which accounts fit and which have a documented reason to act now. The case study walks through three fictional accounts and shows why each one advances, gets held or stays on the watch list.
+- **[GTM Index](https://github.com/LiveWireDepot/gtm-index-case-study)** — A pilot that put seven AI models through the same account-signal tasks. The first round taught me as much about designing a harder test as it did about the models.
+- **[Live Wire Listing Studio](https://github.com/LiveWireDepot/live-wire-listing-studio)** — A tool I built for my antiques business that groups photos, drafts eBay listings and verifies what went live after I approve it. Three production batches accounted for 148 verified live listings.
+
+## Outside work
+
+I’m an amateur radio operator and I run Live Wire Antiques. I collect old radios, telegraph keys and telephones, and I’ll happily follow a small detail on a piece of equipment into an afternoon of research. I also grow cacti. A cactus will teach you patience whether you had that on the agenda or not.
+
+I like learning my way into unfamiliar subjects. Sometimes that ends with a better understanding of how something works. Sometimes it ends with a tool I needed and couldn’t find. That’s why a radio project might turn up here alongside a demand gen workflow.

@@ -14,6 +14,6 @@ Lately I’ve been building and testing AI workflows for account research, prior
 
 ## Outside work
 
-I’m an amateur radio operator and I run Live Wire Antiques. I collect old radios, telegraph keys and telephones, and I’ll happily follow a small detail on a piece of equipment into an afternoon of research. I also grow cacti. A cactus will teach you patience whether you had that on the agenda or not.
+I got my amateur radio license at 12. Today I hold an Extra Class license and operate as W5YF. I also run Live Wire Antiques, where I get to spend time with old radios, telegraph keys, and telephones. I’ll happily follow a small detail on a piece of equipment into an afternoon of research. I also grow cacti. A cactus will teach you patience whether you had that on the agenda or not.
 
 I like learning my way into unfamiliar subjects. Sometimes that ends with a better understanding of how something works. Sometimes it ends with a tool I needed and couldn’t find. That’s why a radio project might turn up here alongside a demand gen workflow.

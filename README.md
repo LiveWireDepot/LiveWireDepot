@@ -10,7 +10,6 @@ Lately I’ve been building and testing AI workflows for account research, prior
 
 - **[Demand Gen Signal Engine](https://github.com/LiveWireDepot/demand-gen-signal-engine)** — A way to tell which accounts fit and which have a documented reason to act now. The case study walks through three fictional accounts and shows why each one advances, gets held or stays on the watch list.
 - **Signal Teardown** — Enter a company’s website to get a source-linked GTM brief with a buying committee, three campaign plays, and a 90-day pipeline model. [Preview the brief](https://signalstackadvisory.com/#teardown) · [Case study](https://github.com/LiveWireDepot/LiveWireDepot/blob/main/signal-stack-teardown.md) · [Run a teardown](https://teardown.signalstackadvisory.com/).
-- **[B2B Data Directory](https://signalstackadvisory.com/data-directory/)** — A searchable catalog of free and low-cost sources for company research and account signals. Filter by market, access method, cost, and evidence. Saved recipes show what was checked and what the source can support.
 - **[GTM Index](https://github.com/LiveWireDepot/gtm-index-case-study)** — A pilot that put seven AI models through the same account-signal tasks. The first round taught me as much about designing a harder test as it did about the models.
 
 ### Other products I’ve built

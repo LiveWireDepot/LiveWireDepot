@@ -26,7 +26,7 @@ I'm a marketer, not a software engineer. I decide what each tool should do, test
 - **[Live Wire Listing Studio](https://github.com/LiveWireDepot/live-wire-listing-studio)** groups photos, drafts eBay listings for my antiques business and verifies what went live after I approve it. Three production batches accounted for 148 verified live listings.
 - **[SKYWARN Console](https://github.com/LiveWireDepot/skywarn-console)** puts radar, warnings, local TV and highway cameras on one screen for storm spotting around Dallas–Fort Worth. [Open the console](https://radarscope.netlify.app/)
 - **[Insulate.dev](https://insulate.dev/)** checks AI-built web apps for security problems before launch. It comes with [Ship It Safe](https://insulate.dev/course), a free course for builders.
-- **Radio Night** is a short mystery you play by tuning an old AM radio past the static to find six stations, each with its own game. [Play it](https://radio-night-fix8h7.freebuff.site)
+- **Radio Night** is a short mystery you play by tuning an old AM radio past the static to find six stations, each with its own game. [Play it](https://radio-night-am.netlify.app)
 - **[SIGNAL](https://github.com/LiveWireDepot/signal-game)** is a browser game that takes a vintage radio through six eras from 1925 to 1985. [Play it](https://livewiredepot.github.io/signal-game/)
 
 ## Outside work
